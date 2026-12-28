@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Treatment Checklist | Natural Holistic Medical Center</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f7f5;
+      color: #1f2d24;
+      margin: 0;
+      padding: 24px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 32px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      margin-top: 0;
+      color: #1b5e3c;
+      font-size: 26px;
+    }
+    p.subtitle {
+      color: #4f6357;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 18px;
+      color: #2c6e49;
+      border-bottom: 1px solid #d9e5dd;
+      padding-bottom: 6px;
+      margin-top: 24px;
+    }
+    ul.checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    ul.checklist li {
+      margin: 10px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+    }
+    ul.checklist input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: #2c6e49;
+      cursor: pointer;
+    }
+    .actions {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .btn-print {
+      background-color: #2c6e49;
+      color: #ffffff;
+    }
+    .btn-reset {
+      background-color: #e2eae5;
+      color: #1f2d24;
+    }
+    .site-link {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #d9e5dd;
+      font-size: 14px;
+      color: #4f6357;
+    }
+    .site-link a,
+    p.subtitle a {
+      color: #1b5e3c;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Natural Holistic Medical Center Treatment Checklist</h1>
+    <p class="subtitle">
+      Check off the evaluations, therapies, or wellness goals you want to discuss during your consultation at
+      <a href="https://naturalholisticmedicalcenter.com/" target="_blank" rel="noopener">Natural Holistic Medical Center</a>.
+    </p>
+
+    <h2>Diagnostics &amp; Lab Work</h2>
+    <ul class="checklist">
+      <li><input type="checkbox" id="t1" /><label for="t1">Comprehensive blood panels (CBC, metabolic, thyroid)</label></li>
+      <li><input type="checkbox" id="t2" /><label for="t2">Hormone blood testing (estrogen, progesterone, testosterone, DHEA)</label></li>
+      <li><input type="checkbox" id="t3" /><label for="t3">Iron, ferritin, and anemia screening</label></li>
+      <li><input type="checkbox" id="t4" /><label for="t4">Gut health, food sensitivity, or inflammation testing</label></li>
+    </ul>
+
+    <h2>Hormone &amp; Anti-Aging</h2>
+    <ul class="checklist">
+      <li><input type="checkbox" id="t5" /><label for="t5">Bioidentical Hormone Replacement Therapy (BHRT)</label></li>
+      <li><input type="checkbox" id="t6" /><label for="t6">Testosterone Replacement Therapy (TRT) and fertility consultation</label></li>
+      <li><input type="checkbox" id="t7" /><label for="t7">Anti-aging and cellular wellness protocols</label></li>
+    </ul>
+
+    <h2>Metabolic &amp; Weight Care</h2>
+    <ul class="checklist">
+      <li><input type="checkbox" id="t8" /><label for="t8">GLP-1 medical weight management and diet planning</label></li>
+      <li><input type="checkbox" id="t9" /><label for="t9">Metabolic optimization and insulin-resistance support</label></li>
+    </ul>
+
+    <h2>Nutrient &amp; IV Support</h2>
+    <ul class="checklist">
+      <li><input type="checkbox" id="t10" /><label for="t10">Targeted supplementation and botanical medicine</label></li>
+      <li><input type="checkbox" id="t11" /><label for="t11">Iron repletion and low-ferritin recovery plans</label></li>
+      <li><input type="checkbox" id="t12" /><label for="t12">Vitamin injections or IV nutrient therapy</label></li>
+    </ul>
+
+    <h2>Core Holistic Therapies</h2>
+    <ul class="checklist">
+      <li><input type="checkbox" id="t13" /><label for="t13">Functional and naturopathic root-cause consultation</label></li>
+      <li><input type="checkbox" id="t14" /><label for="t14">Clinical nutrition, sleep, and stress management planning</label></li>
+      <li><input type="checkbox" id="t15" /><label for="t15">Preventive wellness check-ins and ongoing lab tracking</label></li>
+    </ul>
+
+    <div class="actions">
+      <button class="btn-print" onclick="window.print()">Print / Save PDF</button>
+      <button class="btn-reset" onclick="resetChecks()">Clear All</button>
+    </div>
+
+    <div class="site-link">
+      Ready to book your visit? Learn more at
+      <a href="https://naturalholisticmedicalcenter.com/" target="_blank" rel="noopener">Natural Holistic Medical Center</a>.
+    </div>
+  </div>
+
+  <script>
+    function resetChecks() {
+      document.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
+    }
+  </script>
+</body>
+</html>
